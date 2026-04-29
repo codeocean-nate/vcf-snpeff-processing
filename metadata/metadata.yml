@@ -1,0 +1,16 @@
+metadata_version: 1
+name: vcf-snpeff-processing
+description: Standalone preprocessor capsule for clinical variant analysis workflows.
+  Annotates VCF files with SnpEff (GRCh38.105), parses top-impact annotations per
+  variant, and outputs Parquet tables, indexed VCF.gz, and metadata JSON to /results/
+  for downstream visualization capsules.
+tags:
+- variant annotation
+- SnpEff
+- GRCh38
+- VCF preprocessing
+- clinical genomics
+- bioinformatics
+- genomics
+- R
+- Parquet

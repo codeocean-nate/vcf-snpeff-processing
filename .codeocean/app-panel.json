@@ -1,0 +1,22 @@
+{
+	"version": 1,
+	"general": {
+		"title": "VCF SnpEff Preprocessor",
+		"instructions": "Enter the full path to your VCF file (e.g., /data/test_vcf/test_vcf/NA19240_Y117_YRITrio.chr1.vcf.gz). The capsule annotates variants with SnpEff (GRCh38.105) and outputs Parquet, indexed VCF.gz, and metadata to /results/."
+	},
+	"datasets": [
+		{
+			"id": "1265f5e9-329c-4a65-877a-4c3becd210e3",
+			"name": "test_vcf"
+		}
+	],
+	"parameters": [
+		{
+			"id": "9hwh8pqWQhsHk2vQ",
+			"name": "Input VCF File",
+			"type": "text",
+			"value_type": "string",
+			"required": true
+		}
+	]
+}

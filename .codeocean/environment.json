@@ -1,0 +1,86 @@
+{
+	"version": 1,
+	"base_image": "codeocean/bioconductor-320:RELEASE_3_20_NoGPU",
+	"options": {
+		"registry_host_arg": true,
+		"git_ask_pass": true,
+		"mount_secrets": true
+	},
+	"installers": {
+		"apt": {
+			"packages": [
+				{
+					"name": "bcftools",
+					"version": "1.19-1build2"
+				},
+				{
+					"name": "libbz2-dev",
+					"version": "1.0.8-5.1build0.1"
+				},
+				{
+					"name": "liblzma-dev",
+					"version": "5.6.1+really5.4.5-1ubuntu0.2"
+				},
+				{
+					"name": "openjdk-17-jre-headless",
+					"version": "17.0.18+8-1~24.04.1"
+				},
+				{
+					"name": "samtools",
+					"version": "1.19.2-1build2"
+				},
+				{
+					"name": "tabix",
+					"version": "1.19+ds-1.1build3"
+				},
+				{
+					"name": "zlib1g-dev",
+					"version": "1:1.3.dfsg-3.1ubuntu2.1"
+				}
+			],
+			"install_software_properties_common": true,
+			"install_gnupg": true
+		},
+		"rbioconductor": {
+			"packages": [
+				{
+					"name": "DelayedArray",
+					"version": "0.36.1"
+				},
+				{
+					"name": "SummarizedExperiment",
+					"version": "1.40.0"
+				},
+				{
+					"name": "VariantAnnotation",
+					"version": "1.56.0"
+				}
+			],
+			"r_version": "4.5.2"
+		},
+		"rcran": {
+			"packages": [
+				{
+					"name": "arrow",
+					"version": "23.0.1.2"
+				},
+				{
+					"name": "dplyr",
+					"version": "1.2.1"
+				},
+				{
+					"name": "digest",
+					"version": "0.6.39"
+				},
+				{
+					"name": "jsonlite",
+					"version": "2.0.0"
+				},
+				{
+					"name": "remotes",
+					"version": "2.5.0"
+				}
+			]
+		}
+	}
+}
